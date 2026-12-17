@@ -1,0 +1,115 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>六页图文排版 · 模板</title>
+<style>
+  :root{
+    --bg:#efeee9; --ink:#203332; --muted:#4e615d; --line:#b1bcb5;
+    --accent:#213b39; --accent-ink:#e8eeea; --card:#f7f6f2;
+  }
+  *{box-sizing:border-box}
+  body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.65 'Microsoft YaHei','PingFang SC',sans-serif}
+  main{max-width:1390px;margin:auto;padding:36px 4% 48px}
+  header{display:flex;align-items:flex-end;justify-content:space-between;gap:24px;margin-bottom:22px;border-bottom:1px solid var(--line);padding-bottom:16px}
+  h1{font:36px/1.15 'Source Han Serif CN',SimSun,serif;margin:0}
+  header p{margin:6px 0 0;color:var(--muted);font-size:14px}
+  .meta{text-align:right;color:var(--muted);font-size:12px;line-height:1.9;white-space:nowrap}
+  #grid{display:grid;grid-template-columns:repeat(3,1fr);gap:28px 20px}
+  article{background:var(--card);border:1px solid #e2e0d8;min-width:0;display:flex;flex-direction:column}
+  .cover{aspect-ratio:4/5;width:100%;object-fit:cover;display:block;background:#dfe5e0}
+  .cover-fallback{aspect-ratio:4/5;display:flex;align-items:center;justify-content:center;background:linear-gradient(160deg,#dbe4de,#c9d5ce);color:#5d716b;font-size:13px;letter-spacing:.12em}
+  .body{padding:14px 16px 16px;display:flex;flex-direction:column;gap:8px;flex:1}
+  .no{font:11px/1 Georgia,serif;letter-spacing:.2em;color:var(--muted)}
+  h3{font:20px/1.35 'Source Han Serif CN',SimSun,serif;margin:0}
+  .say{margin:0;color:var(--muted);font-size:13px}
+  .tags{display:flex;flex-wrap:wrap;gap:6px;margin-top:auto;padding-top:6px}
+  .tags span{font-size:11px;padding:2px 8px;border:1px solid var(--line);border-radius:999px;color:var(--muted)}
+  footer{margin-top:28px;display:flex;justify-content:space-between;color:var(--muted);font-size:12px;border-top:1px solid var(--line);padding-top:12px}
+  @media print{body{background:var(--bg)}article{break-inside:avoid}}
+</style>
+</head>
+<body>
+<main>
+  <header>
+    <div>
+      <h1>标题替换：四到八字的主标题</h1>
+      <p>副标题一行：这句先定调，后面的六页都围绕它。</p>
+    </div>
+    <div class="meta">
+      AIGC · 图文排版<br>
+      2026-12-16 · 六页
+    </div>
+  </header>
+
+  <section id="grid">
+    <!-- 01 · 把 .cover-fallback 换成 <img class="cover" src="work/01.png" alt=""> 即可 -->
+    <article>
+      <div class="cover-fallback">01 · 封面图占位</div>
+      <div class="body">
+        <span class="no">01 / 06</span>
+        <h3>第一页标题</h3>
+        <p class="say">一句克制的话，留白给画面。</p>
+        <div class="tags"><span>#话题一</span><span>#话题二</span></div>
+      </div>
+    </article>
+
+    <article>
+      <div class="cover-fallback">02 · 画面占位</div>
+      <div class="body">
+        <span class="no">02 / 06</span>
+        <h3>第二页标题</h3>
+        <p class="say">把方法写具体：先定冷暖，再定分量。</p>
+        <div class="tags"><span>#方法</span></div>
+      </div>
+    </article>
+
+    <article>
+      <div class="cover-fallback">03 · 画面占位</div>
+      <div class="body">
+        <span class="no">03 / 06</span>
+        <h3>第三页标题</h3>
+        <p class="say">一页只说一件事，别堆。</p>
+        <div class="tags"><span>#细节</span></div>
+      </div>
+    </article>
+
+    <article>
+      <div class="cover-fallback">04 · 画面占位</div>
+      <div class="body">
+        <span class="no">04 / 06</span>
+        <h3>第四页标题</h3>
+        <p class="say">写边界：什么不做，比做什么更重要。</p>
+        <div class="tags"><span>#边界</span></div>
+      </div>
+    </article>
+
+    <article>
+      <div class="cover-fallback">05 · 画面占位</div>
+      <div class="body">
+        <span class="no">05 / 06</span>
+        <h3>第五页标题</h3>
+        <p class="say">把动效的方向写清楚：雾、帘、灯、衣摆。</p>
+        <div class="tags"><span>#动态</span></div>
+      </div>
+    </article>
+
+    <article>
+      <div class="cover-fallback">06 · 尾图占位</div>
+      <div class="body">
+        <span class="no">06 / 06</span>
+        <h3>第六页：收束</h3>
+        <p class="say">一句判决句收尾，不加问句。</p>
+        <div class="tags"><span>#收尾</span></div>
+      </div>
+    </article>
+  </section>
+
+  <footer>
+    <span>六页图文排版 · 模板</span>
+    <span>改字 → 换图 → shot.py 截图</span>
+  </footer>
+</main>
+</body>
+</html>
